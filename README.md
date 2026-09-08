@@ -56,3 +56,11 @@ Resources, notes, and preparation material for the Claude Certified Architect â€
 - [2. Dev Workflow](./5.%20Team%20Enablement%20%26%20Operational%20Productivity/2.%20Dev%20Workflow.md)
 - [2.1 Excercise](./5.%20Team%20Enablement%20%26%20Operational%20Productivity/2.1%20Excercise.md)
 - [3. Operational Support](./5.%20Team%20Enablement%20%26%20Operational%20Productivity/3.%20Operational%20Support.md)
+
+
+---
+### Test Set 
+1. [Test Set 1](TestSet.md)
+2. [Test Set 2](TestSet2.md) 
+3. [Test Set 3](TestSet3.md) 
+4. [Test Set 4](TestSet4.md) 
